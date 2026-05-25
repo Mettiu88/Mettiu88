@@ -48,8 +48,6 @@ I enjoy working on challenging technical problems, architecture design and devel
 ### Tools & Platforms
 
 ![Git](https://img.shields.io/badge/-Git-black?style=flat-square&logo=git)
-![Zendesk](https://img.shields.io/badge/-Zendesk-black?style=flat-square&logo=zendesk)
-![TailwindCSS](https://img.shields.io/badge/-TailwindCSS-black?style=flat-square&logo=tailwindcss)
 ![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-black?style=flat-square&logo=postgresql)
 
 ---
