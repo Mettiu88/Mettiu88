@@ -86,7 +86,6 @@ You can find my publications here:
 - 🎧 I enjoy DJing and music in general
 - 🖥️ Linux and self-hosted infrastructure enthusiast
 - 🚗 Automotive and tech lover
-- ☕ Coffee-powered developer
 - ✈️ I used to travel a lot
 
 ---
